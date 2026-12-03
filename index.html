@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جدار الشرف — كلية الطب</title>
+<meta name="description" content="جدار الشرف لخريجي كلية الطب — دفعة 2026">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Great+Vibes&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="intro">
+  <div class="dust"></div>
+  <div class="caduceus">⚕️</div>
+  <svg class="ecg" viewBox="0 0 520 90" aria-hidden="true">
+    <path d="M0 45 H120 l14 -18 l16 36 l12 -52 l14 66 l10 -32 h60 l12 -14 l14 28 l10 -40 l12 26 h48 l10 -10 l12 20 l8 -24 l10 14 H520"/>
+  </svg>
+  <div class="intro-kicker">Faculty of Medicine</div>
+  <h1 class="intro-title">جدار الشرف</h1>
+  <p class="intro-sub">خريجو كلية الطب — دفعة 2026</p>
+  <div class="pulse-ring"></div>
+  <button id="enterBtn">ادخل الجدار</button>
+</div>
+
+<!-- الترويسة -->
+<header>
+  <div class="brand">
+    <h1>جدار الشرف</h1>
+    <small>Class of 2026</small>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="ابحث بالاسم…">
+    <button id="pause">إيقاف مؤقت</button>
+  </div>
+</header>
+
+<!-- الجدار -->
+<main id="wall" aria-live="polite"></main>
+
+<!-- نافذة الخريج -->
+<div id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box"></div>
+</div>
+
+<footer>صُنع بحب لدفعة 2026 ⚕️</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
